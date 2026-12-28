@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "scope_id": "SCOPE-DEMO",
+  "as_of": "2000-01-01",
+  "review_mode": "HISTORICAL",
+  "authorization": {
+    "approved": false,
+    "role": "ERP_ADMIN",
+    "receipt_ref": "EV-PENDING-AUTH",
+    "approved_on": "2000-01-01",
+    "valid_through": "2000-01-01",
+    "asset_aliases": [
+      "ERP-DEMO"
+    ]
+  },
+  "evidence": [],
+  "assets": [
+    {
+      "alias": "ERP-DEMO",
+      "product": "OTHER",
+      "deployment": "UNKNOWN",
+      "version": "UNKNOWN",
+      "version_ref": null,
+      "finance_scope": "UNKNOWN",
+      "finance_scope_ref": null,
+      "bank_scope": "UNKNOWN",
+      "bank_scope_ref": null,
+      "patch_review": {
+        "result": "UNKNOWN",
+        "advisory_ref": null,
+        "patch_ref": null
+      },
+      "controls": {
+        "DEPLOYMENT_BOUNDARY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "RUNTIME_BASELINE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "CUSTOM_EXTENSION_SUPPORT": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "COMPONENT_INVENTORY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "PATCH_SUPPORT": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "IDENTITY_AND_SCOPE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "AGENT_TRUST_BOUNDARY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "AGENT_APPROVAL": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "ACCESS_RESTRICTION": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "MFA_ADMIN": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "LEAST_PRIVILEGE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "AUDIT_COVERAGE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "BACKUP_RECOVERY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "FINANCE_DUAL_APPROVAL": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "PAYEE_WHITELIST": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "PAYMENT_LIMIT": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "BANK_INDEPENDENT_APPROVAL": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "FINANCE_RECONCILIATION": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SUSPECTED_ANOMALY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "PROMPT_INJECTION_REGRESSION": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "AGENT_TOOL_SCOPE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "AGENT_DATA_BOUNDARY": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SUPPLY_CHAIN_SBOM_LOCK": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SUPPLY_CHAIN_PROVENANCE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SUPPLY_CHAIN_ADVISORY_REVIEW": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SUPPLY_CHAIN_BUILD_MATCH": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "APPLICATION_DATA_HANDLING": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "API_AUTHORIZATION": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "SECRETS_AND_ENCRYPTION": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "MALICIOUS_ACTIVITY_RESPONSE": {
+          "status": "UNKNOWN",
+          "ref": null
+        },
+        "CHANGE_INTEGRITY": {
+          "status": "UNKNOWN",
+          "ref": null
+        }
+      }
+    }
+  ]
+}

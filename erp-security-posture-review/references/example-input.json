@@ -1,0 +1,498 @@
+{
+  "schema_version": 2,
+  "scope_id": "SCOPE-DEMO",
+  "as_of": "2025-01-15",
+  "authorization": {
+    "approved": true,
+    "role": "ERP_ADMIN",
+    "receipt_ref": "EV-AUTH001",
+    "approved_on": "2025-01-15",
+    "valid_through": "2025-01-15",
+    "asset_aliases": [
+      "ERP-DEMO"
+    ]
+  },
+  "evidence": [
+    {
+      "ref": "EV-AUTH001",
+      "kind": "AUTHORIZATION",
+      "asset_alias": "GLOBAL",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_AUTHORIZATION_RECORD",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "SCOPE_AUTHORIZATION": "APPROVED"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-ADVISORY1",
+      "kind": "OFFICIAL_ADVISORY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "OFFICIAL_VENDOR_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "ADVISORY_APPLICABILITY": "AFFECTED"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-VERSION1",
+      "kind": "VERSION",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_VERSION_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "VERSION_IDENTITY": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-PATCH001",
+      "kind": "PATCH",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_PATCH_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "PATCH_REVIEW": "REMEDIATED"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-SCOPE001",
+      "kind": "MODULE_SCOPE",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "DEPLOYMENT_BOUNDARY": "VERIFIED_OK",
+        "FINANCE_SCOPE": "ENABLED"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONFIG01",
+      "kind": "SECURITY_CONFIG",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "ACCESS_RESTRICTION": "VERIFIED_OK",
+        "MFA_ADMIN": "VERIFIED_OK",
+        "LEAST_PRIVILEGE": "VERIFIED_OK",
+        "IDENTITY_AND_SCOPE": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-AUDIT001",
+      "kind": "AUDIT_SUMMARY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "AUDIT_COVERAGE": "VERIFIED_OK",
+        "SUSPECTED_ANOMALY": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-BACKUP01",
+      "kind": "BACKUP_RESTORE",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "BACKUP_RECOVERY": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-FINANCE1",
+      "kind": "FINANCE_CONFIG",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "FINANCE_DUAL_APPROVAL": "VERIFIED_OK",
+        "PAYEE_WHITELIST": "VERIFIED_OK",
+        "PAYMENT_LIMIT": "VERIFIED_OK",
+        "BANK_INDEPENDENT_APPROVAL": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-RECON001",
+      "kind": "FINANCE_RECON",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "FINANCE_RECONCILIATION": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-COMP001",
+      "kind": "COMPONENT_SUMMARY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "COMPONENT_INVENTORY": "VERIFIED_OK",
+        "PATCH_SUPPORT": "VERIFIED_OK",
+        "RUNTIME_BASELINE": "VERIFIED_OK",
+        "CUSTOM_EXTENSION_SUPPORT": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-AGENT001",
+      "kind": "AGENT_POLICY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "AGENT_TRUST_BOUNDARY": "VERIFIED_OK",
+        "AGENT_APPROVAL": "VERIFIED_OK",
+        "AGENT_TOOL_SCOPE": "VERIFIED_OK",
+        "AGENT_DATA_BOUNDARY": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-BANK001",
+      "kind": "BANK_SCOPE",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "BANK_SCOPE": "ENABLED"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL01",
+      "kind": "AGENT_TEST_REPORT",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "AUTHORIZED_REPORT_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "PROMPT_INJECTION_REGRESSION": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL02",
+      "kind": "DEPENDENCY_INVENTORY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "SUPPLY_CHAIN_SBOM_LOCK": "VERIFIED_OK"
+      },
+      "baseline_ref": "EV-CONTROL02"
+    },
+    {
+      "ref": "EV-CONTROL03",
+      "kind": "ARTIFACT_VERIFICATION",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "SUPPLY_CHAIN_PROVENANCE": "VERIFIED_OK"
+      },
+      "baseline_ref": "EV-CONTROL02"
+    },
+    {
+      "ref": "EV-CONTROL04",
+      "kind": "DEPENDENCY_ADVISORY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "OFFICIAL_VENDOR_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "SUPPLY_CHAIN_ADVISORY_REVIEW": "VERIFIED_OK"
+      },
+      "baseline_ref": "EV-CONTROL02"
+    },
+    {
+      "ref": "EV-CONTROL05",
+      "kind": "BUILD_ATTESTATION",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "SUPPLY_CHAIN_BUILD_MATCH": "VERIFIED_OK"
+      },
+      "baseline_ref": "EV-CONTROL02"
+    },
+    {
+      "ref": "EV-CONTROL06",
+      "kind": "AUTHORIZED_APP_SECURITY_REVIEW",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "AUTHORIZED_REPORT_REVIEW",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "assertions": {
+        "APPLICATION_DATA_HANDLING": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL07",
+      "kind": "ACCESS_ROLE_REVIEW",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "API_AUTHORIZATION": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL08",
+      "kind": "CREDENTIAL_CONTROL_REVIEW",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "SECRETS_AND_ENCRYPTION": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL09",
+      "kind": "ENDPOINT_MONITORING_SUMMARY",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "MALICIOUS_ACTIVITY_RESPONSE": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    },
+    {
+      "ref": "EV-CONTROL10",
+      "kind": "CHANGE_CONTROL_REVIEW",
+      "asset_alias": "ERP-DEMO",
+      "observed_on": "2025-01-15",
+      "verified": true,
+      "source_class": "ADMIN_CONTROL_REVIEW",
+      "product": null,
+      "version": null,
+      "assertions": {
+        "CHANGE_INTEGRITY": "VERIFIED_OK"
+      },
+      "baseline_ref": null
+    }
+  ],
+  "assets": [
+    {
+      "alias": "ERP-DEMO",
+      "product": "OTHER",
+      "version": "DEMO-1",
+      "version_ref": "EV-VERSION1",
+      "finance_scope": "ENABLED",
+      "finance_scope_ref": "EV-SCOPE001",
+      "patch_review": {
+        "result": "REMEDIATED",
+        "advisory_ref": "EV-ADVISORY1",
+        "patch_ref": "EV-PATCH001"
+      },
+      "controls": {
+        "ACCESS_RESTRICTION": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONFIG01"
+        },
+        "MFA_ADMIN": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONFIG01"
+        },
+        "LEAST_PRIVILEGE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONFIG01"
+        },
+        "AUDIT_COVERAGE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AUDIT001"
+        },
+        "BACKUP_RECOVERY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-BACKUP01"
+        },
+        "FINANCE_DUAL_APPROVAL": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-FINANCE1"
+        },
+        "PAYEE_WHITELIST": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-FINANCE1"
+        },
+        "PAYMENT_LIMIT": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-FINANCE1"
+        },
+        "FINANCE_RECONCILIATION": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-RECON001"
+        },
+        "SUSPECTED_ANOMALY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AUDIT001"
+        },
+        "COMPONENT_INVENTORY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-COMP001"
+        },
+        "PATCH_SUPPORT": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-COMP001"
+        },
+        "IDENTITY_AND_SCOPE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONFIG01"
+        },
+        "AGENT_TRUST_BOUNDARY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AGENT001"
+        },
+        "AGENT_APPROVAL": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AGENT001"
+        },
+        "DEPLOYMENT_BOUNDARY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-SCOPE001"
+        },
+        "RUNTIME_BASELINE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-COMP001"
+        },
+        "CUSTOM_EXTENSION_SUPPORT": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-COMP001"
+        },
+        "BANK_INDEPENDENT_APPROVAL": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-FINANCE1"
+        },
+        "AGENT_TOOL_SCOPE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AGENT001"
+        },
+        "AGENT_DATA_BOUNDARY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-AGENT001"
+        },
+        "PROMPT_INJECTION_REGRESSION": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL01"
+        },
+        "SUPPLY_CHAIN_SBOM_LOCK": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL02"
+        },
+        "SUPPLY_CHAIN_PROVENANCE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL03"
+        },
+        "SUPPLY_CHAIN_ADVISORY_REVIEW": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL04"
+        },
+        "SUPPLY_CHAIN_BUILD_MATCH": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL05"
+        },
+        "APPLICATION_DATA_HANDLING": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL06"
+        },
+        "API_AUTHORIZATION": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL07"
+        },
+        "SECRETS_AND_ENCRYPTION": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL08"
+        },
+        "MALICIOUS_ACTIVITY_RESPONSE": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL09"
+        },
+        "CHANGE_INTEGRITY": {
+          "status": "VERIFIED_OK",
+          "ref": "EV-CONTROL10"
+        }
+      },
+      "deployment": "ON_PREMISES",
+      "bank_scope": "ENABLED",
+      "bank_scope_ref": "EV-BANK001"
+    }
+  ],
+  "review_mode": "HISTORICAL"
+}
